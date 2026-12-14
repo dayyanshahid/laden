@@ -4,6 +4,9 @@
   "description": "An office tool to search US medical providers, enrich them with front-desk calling scripts, and export directly to Excel (.xlsx) and CSV.",
   "main": "server.js",
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "dev": "node --watch server.js",
     "start": "node server.js",

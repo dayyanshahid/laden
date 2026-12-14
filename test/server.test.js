@@ -2,7 +2,7 @@ import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import http from 'http';
 import vm from 'node:vm';
-import { app } from '../server.js';
+import { app } from '../app.js';
 
 let server;
 let baseUrl;
